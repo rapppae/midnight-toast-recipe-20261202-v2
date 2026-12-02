@@ -1,7 +1,7 @@
 """Midnight Toast, v5 — a two-minute recipe for one slice.
 
 One slice of brioche, three pantry things: Nutella, banana, sea salt.
-Golden outside, melty inside.
+Crisp outside, melty inside, sweet-salty all over.
 """
 
 import os
