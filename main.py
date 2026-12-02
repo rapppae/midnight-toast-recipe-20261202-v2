@@ -1,7 +1,7 @@
 """The Midnight Toast Recipe Contest — make.fun bounty entry.
 
-Entry (v3, one slice of bread, 4 pantry ingredients: butter, strawberries, honey, sugar):
-Toast one slice of white bread, spread butter, add sliced strawberries, drizzle honey, sprinkle sugar — buttery, bright, sweet, ready in two minutes.
+Entry (v4, one slice of bread, 3 pantry ingredients: Nutella, banana, sea salt):
+Toast one slice of brioche, spread Nutella, top with sliced banana, sprinkle sea salt — warm, gooey, sweet-salty, ready in two minutes.
 
 A short toast recipe starting from a single slice of bread.
 """
@@ -9,7 +9,7 @@ A short toast recipe starting from a single slice of bread.
 import os
 from pathlib import Path
 
-ENTRY = "Toast one slice of white bread, spread butter, add sliced strawberries, drizzle honey, sprinkle sugar — buttery, bright, sweet, ready in two minutes."
+ENTRY = "Toast one slice of brioche, spread Nutella, top with sliced banana, sprinkle sea salt — warm, gooey, sweet-salty, ready in two minutes."
 
 
 def main() -> None:
